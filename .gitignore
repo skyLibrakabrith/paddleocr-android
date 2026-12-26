@@ -1,0 +1,32 @@
+# 构建产物
+app/build/
+*.dex
+*.apk
+*.class
+
+# 模型（体积大，不入库）
+models/
+*.gguf
+*.onnx
+
+# 工具链（README 里说明了怎么下载）
+jbr21/
+jdk17/
+llama-b12535/
+ort/
+ortjar*/
+aapt2x/
+d8x/
+apksignerx/
+tmuxlib/
+sdk33/
+android.jar
+ecj.jar
+d8.jar
+
+# 临时
+*.tar
+*.tar.xz
+*.deb
+tmpx/
+*.log
